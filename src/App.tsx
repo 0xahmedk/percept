@@ -26,7 +26,6 @@ import { LogicGatePlayground } from "./components/playground/AndGatePlayground";
 import { CatDetectorPlayground } from "./components/playground/CatDetectorPlayground";
 import { BeachDaySandbox } from "./components/playground/BeachDaySandbox";
 import { PerceptronPlayground } from "./components/playground";
-import { ViewCounter } from "./commons/ViewCounter";
 
 function App() {
   // Mobile warning state
@@ -350,7 +349,6 @@ function App() {
               </Box>
             </Stack>
 
-            <ViewCounter />
           </Stack>
         </Container>
       </Box>
